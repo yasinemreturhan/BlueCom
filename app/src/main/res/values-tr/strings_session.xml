@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_active_session">Etkin oturuma dön</string>
+    <string name="home_recent">Son oturumlar</string>
+
+    <!-- Lobby -->
+    <string name="lobby_using_transport">Radyo: %1$s</string>
+    <string name="lobby_create_walkie">Yeni grup başlat</string>
+    <string name="lobby_create_tour">Tur başlat (rehber sizsiniz)</string>
+    <string name="lobby_create_walkie_button">Grup oluştur</string>
+    <string name="lobby_create_tour_button">Turu başlat</string>
+    <string name="lobby_name_label">Ad</string>
+    <string name="lobby_pin_label">PIN (isteğe bağlı)</string>
+    <string name="lobby_pin_hint">4–8 rakam. Açık oturum için boş bırakın.</string>
+    <string name="lobby_scan_qr">QR kod ile katıl</string>
+    <string name="lobby_nearby_header">Yakında</string>
+    <string name="lobby_none_walkie">Henüz grup bulunamadı. Birinden grup oluşturmasını isteyin veya kendiniz oluşturun.</string>
+    <string name="lobby_none_tour">Henüz tur bulunamadı. Rehberin turu başlattığından ve yakında olduğundan emin olun.</string>
+    <string name="lobby_hosted_by">Yönetici: %1$s</string>
+    <string name="lobby_via_relay">Başka bir katılımcı üzerinden erişilebilir</string>
+    <string name="lobby_locked">Yönetici tarafından kilitlendi</string>
+    <string name="lobby_pin_protected">PIN gerekli</string>
+    <string name="lobby_join">Katıl</string>
+    <string name="lobby_enter_pin">PIN girin</string>
+    <string name="lobby_join_failed">Katılınamadı: %1$s</string>
+
+    <!-- Session -->
+    <string name="session_leave">Ayrıl</string>
+    <string name="session_close">Kapat</string>
+    <string name="session_leave_confirm_title">Oturumdan ayrılınsın mı?</string>
+    <string name="session_leave_confirm_body">Oturum devam ettiği sürece yeniden katılabilirsiniz.</string>
+    <string name="session_close_confirm_title">Oturum herkes için kapatılsın mı?</string>
+    <string name="session_close_confirm_body">Tüm katılımcıların bağlantısı kesilir. Siz olmadan sürmesi için önce yöneticiliği devredin.</string>
+    <string name="session_role">Rolünüz: %1$s</string>
+    <string name="session_depth">Röle atlaması sayısı: %1$d</string>
+    <string name="session_relaying">Ses aktardığınız yakın telefon: %1$d</string>
+    <string name="session_channel_free">Kanal boş</string>
+    <string name="session_you_are_speaking">Siz konuşuyorsunuz</string>
+    <string name="session_speaking">%1$s konuşuyor</string>
+    <string name="session_ptt">Bas-konuş</string>
+    <string name="session_ptt_hint">Konuşmak için basılı tutun</string>
+    <string name="session_waiting_floor">Kanal bekleniyor…</string>
+    <string name="session_priority_talk">Araya gir (öncelikli)</string>
+    <string name="session_start_broadcast">Gruba konuşmaya başla</string>
+    <string name="session_stop_broadcast">Konuşmayı bitir</string>
+    <string name="session_listener_hint">Dinliyorsunuz. Rehber konuşmanıza izin verebilir.</string>
+    <string name="session_request_speak">Söz iste</string>
+    <string name="session_you_are_muted">Yönetici sesinizi kapattı.</string>
+    <string name="session_output">Ses çıkışı</string>
+    <string name="session_mute_speaker">Sesi kapat</string>
+    <string name="session_unmute_speaker">Sesi aç</string>
+    <string name="session_host_controls">Yönetici kontrolleri</string>
+    <string name="session_lock">Oturumu kilitle (yeni katılımcı yok)</string>
+    <string name="session_allow_requests">Söz isteklerine izin ver</string>
+    <string name="session_speak_requests">Söz istekleri</string>
+    <string name="session_allow">İzin ver</string>
+    <string name="session_dismiss">Yok say</string>
+    <plurals name="session_participants">
+        <item quantity="one">%1$d katılımcı</item>
+        <item quantity="other">%1$d katılımcı</item>
+    </plurals>
+    <string name="session_member_you">%1$s (siz)</string>
+    <string name="session_muted">Sessize alındı</string>
+    <string name="session_via_relay_depth">Röle üzerinden, yöneticiden atlama: %1$d</string>
+    <string name="session_member_actions">Katılımcı işlemleri</string>
+    <string name="session_mute">Sessize al</string>
+    <string name="session_unmute">Sesini aç</string>
+    <string name="session_make_speaker">Konuşmasına izin ver</string>
+    <string name="session_make_listener">Dinleyici yap</string>
+    <string name="session_make_admin">Admin yap (araya girebilir)</string>
+    <string name="session_remove_admin">Adminliği kaldır</string>
+    <string name="session_transfer_host">Yönetici yap</string>
+    <string name="session_remove">Oturumdan çıkar</string>
+    <string name="session_show_qr">QR kodu göster</string>
+    <string name="session_qr_hint">Katılımcılar bu kodu tarayarak PIN olmadan katılır.</string>
+    <string name="session_qr_pin_note">PIN ayarlı olsa da QR kod içeri girmeyi sağlar. Yalnızca kabul etmek istediğiniz kişilere gösterin.</string>
+    <string name="session_code">Oturum %1$s</string>
+    <string name="close">Kapat</string>
+    <string name="cancel">İptal</string>
+
+    <string name="status_connecting">Bağlanıyor</string>
+    <string name="status_connected">Bağlı</string>
+    <string name="status_reconnecting">Yeniden bağlanıyor…</string>
+    <string name="status_host_unreachable">Yöneticiye ulaşılamıyor</string>
+    <string name="status_broadcasting">Yayında</string>
+    <string name="status_listening">Dinleniyor</string>
+
+    <string name="ended_left">Oturumdan ayrıldınız.</string>
+    <string name="ended_closed">Yönetici oturumu kapattı.</string>
+    <string name="ended_removed">Yönetici sizi oturumdan çıkardı.</string>
+    <string name="ended_connection_lost">Bağlantı koptu. Oturum yeniden bulunamadı.</string>
+    <string name="ended_join_failed">Oturuma katılınamadı.</string>
+
+    <string name="role_host">Yönetici</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_speaker">Konuşmacı</string>
+    <string name="role_listener">Dinleyici</string>
+
+    <string name="route_speaker">Hoparlör</string>
+    <string name="route_earpiece">Ahize</string>
+    <string name="route_wired">Kulaklık</string>
+    <string name="route_bluetooth">Bluetooth</string>
+    <string name="route_usb">USB ses</string>
+    <string name="route_other">Diğer</string>
+
+    <string name="profile_low">Düşük bant genişliği</string>
+    <string name="profile_balanced">Dengeli</string>
+    <string name="profile_high">Yüksek kalite</string>
+
+    <string name="transport_auto">Otomatik</string>
+    <string name="transport_nearby">Nearby Connections</string>
+    <string name="transport_wifi_direct">Wi-Fi Direct</string>
+    <string name="transport_ble">Bluetooth Low Energy</string>
+    <string name="transport_bluetooth">Bluetooth</string>
+    <string name="transport_wifi_aware">Wi-Fi Aware</string>
+
+    <string name="stats_title">Ölçülen ses kalitesi</string>
+    <string name="stats_note">Bu telefonda ölçülen değerler. Ağ gecikmesi yalnızca saat farkı tahmin edilebilen, doğrudan bağlı göndericiler için gösterilir.</string>
+    <string name="stats_output_buffer">Çıkış tamponu: %1$d ms</string>
+    <string name="stats_effects">Yankı giderme: %1$s · Gürültü azaltma: %2$s · Kazanç kontrolü: %3$s</string>
+    <string name="stats_none">Henüz ses alınmadı.</string>
+    <string name="stats_source">%1$s: kayıp %%%2$s · geç %3$d · hedef %4$d ms · tampon %5$d ms · ağ %6$s ms</string>
+
+    <string name="notice_floor_busy">Başka biri konuşuyor.</string>
+    <string name="notice_floor_muted">Yönetici sesinizi kapattı.</string>
+    <string name="notice_floor_not_allowed">Dinleyiciler konuşamaz. Rehberden izin isteyin.</string>
+    <string name="notice_audio_problem">Ses sorunu: %1$s</string>
+    <string name="notice_headset_unplugged">Kulaklık çıkarıldı. Hoparlörden çalmamak için ses kapatıldı.</string>
+    <string name="notice_focus_lost">Başka bir uygulama (örneğin telefon görüşmesi) sesi devraldı.</string>
+    <string name="notice_became_host">Artık yöneticisiniz.</string>
+    <string name="notice_speak_request">%1$s söz istiyor.</string>
+    <string name="notification_channel">Etkin oturum</string>
+
+    <string name="perm_session_body">BlueCom’un diğer telefonları bulmak için yakın cihaz erişimine, konuşmak için mikrofona ve etkin oturumu göstermek için bildirimlere ihtiyacı var. İnternete hiçbir şey gönderilmez ve ses asla kaydedilmez.</string>
+    <string name="perm_mic_body">Konuşmak için BlueCom’un mikrofona ihtiyacı var. Ses yalnızca konuşma tuşunu basılı tuttuğunuzda gönderilir ve asla saklanmaz.</string>
+    <string name="perm_camera_body">Kamera yalnızca oturum QR kodunu bu telefonda okumak için kullanılır.</string>
+
+    <string name="qr_scan_title">QR kodu tara</string>
+    <string name="qr_scan_hint">Kamerayı yöneticinin telefonundaki QR koda tutun.</string>
+    <string name="qr_scan_invalid">Bu bir BlueCom QR kodu değil.</string>
+
+    <string name="settings_audio_quality">Ses kalitesi</string>
+    <string name="settings_audio_quality_hint">Oluşturduğunuz oturumlarda kullanılır. Dinleyiciler paket kaybı bildirirse yönetici kaliteyi otomatik düşürür.</string>
+    <string name="settings_transport">Radyo</string>
+    <string name="settings_transport_hint">Bir oturumdaki herkes aynı radyoyu kullanmalıdır. QR kodlar yöneticinin seçimini taşır.</string>
+    <string name="settings_noise">Arka plan gürültüsü azaltma</string>
+    <string name="settings_noise_hint">Rüzgâr, trafik, kalabalık ve makine gürültüsünü sesiniz gönderilmeden önce temizler. Güçlü, cihaz üzerinde çalışan bir sinir ağı (RNNoise) kullanır ve her telefonda aynı çalışır; Sistem, telefonun kendi filtresini kullanır ve bazı telefonlarda yoktur.</string>
+    <string name="noise_off">Kapalı</string>
+    <string name="noise_system">Sistem</string>
+    <string name="noise_strong">Güçlü</string>
+    <string name="settings_relay">Başkaları için röle ol</string>
+    <string name="settings_relay_hint" formatted="false">Daha uzaktaki telefonların sizin üzerinizden katılmasını sağlar. Pil %30’un altına düşünce otomatik kapanır.</string>
+</resources>

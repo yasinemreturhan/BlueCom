@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_active_session">Return to active session</string>
+    <string name="home_recent">Recent sessions</string>
+
+    <!-- Lobby -->
+    <string name="lobby_using_transport">Radio: %1$s</string>
+    <string name="lobby_create_walkie">Start a new group</string>
+    <string name="lobby_create_tour">Start a tour (you are the guide)</string>
+    <string name="lobby_create_walkie_button">Create group</string>
+    <string name="lobby_create_tour_button">Start tour</string>
+    <string name="lobby_name_label">Name</string>
+    <string name="lobby_pin_label">PIN (optional)</string>
+    <string name="lobby_pin_hint">4–8 digits. Leave empty for an open session.</string>
+    <string name="lobby_scan_qr">Join with QR code</string>
+    <string name="lobby_nearby_header">Nearby</string>
+    <string name="lobby_none_walkie">No groups found yet. Ask someone to create one, or create your own.</string>
+    <string name="lobby_none_tour">No tours found yet. Make sure the guide has started the tour and is nearby.</string>
+    <string name="lobby_hosted_by">Host: %1$s</string>
+    <string name="lobby_via_relay">Reachable through another participant</string>
+    <string name="lobby_locked">Locked by the host</string>
+    <string name="lobby_pin_protected">PIN required</string>
+    <string name="lobby_join">Join</string>
+    <string name="lobby_enter_pin">Enter PIN</string>
+    <string name="lobby_join_failed">Could not join: %1$s</string>
+
+    <!-- Session -->
+    <string name="session_leave">Leave</string>
+    <string name="session_close">Close</string>
+    <string name="session_leave_confirm_title">Leave this session?</string>
+    <string name="session_leave_confirm_body">You can join again while it is still running.</string>
+    <string name="session_close_confirm_title">Close the session for everyone?</string>
+    <string name="session_close_confirm_body">All participants will be disconnected. To keep it running without you, transfer the host role first.</string>
+    <string name="session_role">Your role: %1$s</string>
+    <string name="session_depth">Connected through relay hops: %1$d</string>
+    <string name="session_relaying">Relaying audio for nearby phones: %1$d</string>
+    <string name="session_channel_free">Channel is free</string>
+    <string name="session_you_are_speaking">You are speaking</string>
+    <string name="session_speaking">%1$s is speaking</string>
+    <string name="session_ptt">Push to talk</string>
+    <string name="session_ptt_hint">Hold to talk</string>
+    <string name="session_waiting_floor">Waiting for the channel…</string>
+    <string name="session_priority_talk">Interrupt (priority)</string>
+    <string name="session_start_broadcast">Start speaking to the group</string>
+    <string name="session_stop_broadcast">Stop speaking</string>
+    <string name="session_listener_hint">You are listening. The guide can let you speak.</string>
+    <string name="session_request_speak">Ask to speak</string>
+    <string name="session_you_are_muted">The host has muted you.</string>
+    <string name="session_output">Audio output</string>
+    <string name="session_mute_speaker">Mute playback</string>
+    <string name="session_unmute_speaker">Unmute playback</string>
+    <string name="session_host_controls">Host controls</string>
+    <string name="session_lock">Lock session (no new participants)</string>
+    <string name="session_allow_requests">Allow requests to speak</string>
+    <string name="session_speak_requests">Requests to speak</string>
+    <string name="session_allow">Allow</string>
+    <string name="session_dismiss">Dismiss</string>
+    <plurals name="session_participants">
+        <item quantity="one">%1$d participant</item>
+        <item quantity="other">%1$d participants</item>
+    </plurals>
+    <string name="session_member_you">%1$s (you)</string>
+    <string name="session_muted">Muted</string>
+    <string name="session_via_relay_depth">Via relay, hops from host: %1$d</string>
+    <string name="session_member_actions">Participant actions</string>
+    <string name="session_mute">Mute</string>
+    <string name="session_unmute">Unmute</string>
+    <string name="session_make_speaker">Allow to speak</string>
+    <string name="session_make_listener">Make listener</string>
+    <string name="session_make_admin">Make admin (can interrupt)</string>
+    <string name="session_remove_admin">Remove admin</string>
+    <string name="session_transfer_host">Make host</string>
+    <string name="session_remove">Remove from session</string>
+    <string name="session_show_qr">Show QR code</string>
+    <string name="session_qr_hint">Participants scan this code to join without a PIN.</string>
+    <string name="session_qr_pin_note">The QR code lets people in even though a PIN is set. Show it only to people you want to admit.</string>
+    <string name="session_code">Session %1$s</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="status_connecting">Connecting</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_reconnecting">Reconnecting…</string>
+    <string name="status_host_unreachable">Host not reachable</string>
+    <string name="status_broadcasting">Broadcasting</string>
+    <string name="status_listening">Listening</string>
+
+    <string name="ended_left">You left the session.</string>
+    <string name="ended_closed">The host closed the session.</string>
+    <string name="ended_removed">The host removed you from the session.</string>
+    <string name="ended_connection_lost">Connection lost. The session could not be found again.</string>
+    <string name="ended_join_failed">Could not join the session.</string>
+
+    <string name="role_host">Host</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_speaker">Speaker</string>
+    <string name="role_listener">Listener</string>
+
+    <string name="route_speaker">Speaker</string>
+    <string name="route_earpiece">Earpiece</string>
+    <string name="route_wired">Headphones</string>
+    <string name="route_bluetooth">Bluetooth</string>
+    <string name="route_usb">USB audio</string>
+    <string name="route_other">Other</string>
+
+    <string name="profile_low">Low bandwidth</string>
+    <string name="profile_balanced">Balanced</string>
+    <string name="profile_high">High quality</string>
+
+    <string name="transport_auto">Automatic</string>
+    <string name="transport_nearby">Nearby Connections</string>
+    <string name="transport_wifi_direct">Wi-Fi Direct</string>
+    <string name="transport_ble">Bluetooth Low Energy</string>
+    <string name="transport_bluetooth">Bluetooth</string>
+    <string name="transport_wifi_aware">Wi-Fi Aware</string>
+
+    <string name="stats_title">Measured audio quality</string>
+    <string name="stats_note">Values measured on this phone. Network delay is shown only for directly connected senders whose clock offset could be estimated.</string>
+    <string name="stats_output_buffer">Output buffer: %1$d ms</string>
+    <string name="stats_effects">Echo cancel: %1$s · Noise reduction: %2$s · Gain ctrl: %3$s</string>
+    <string name="stats_none">No audio received yet.</string>
+    <string name="stats_source">%1$s: loss %2$s%% · late %3$d · target %4$d ms · buffered %5$d ms · network %6$s ms</string>
+
+    <string name="notice_floor_busy">Someone else is speaking.</string>
+    <string name="notice_floor_muted">You are muted by the host.</string>
+    <string name="notice_floor_not_allowed">Listeners cannot speak. Ask the guide for permission.</string>
+    <string name="notice_audio_problem">Audio problem: %1$s</string>
+    <string name="notice_headset_unplugged">Headphones disconnected. Playback muted to avoid using the loudspeaker.</string>
+    <string name="notice_focus_lost">Another app (for example a phone call) took over audio.</string>
+    <string name="notice_became_host">You are now the host.</string>
+    <string name="notice_speak_request">%1$s asks to speak.</string>
+    <string name="notification_channel">Active session</string>
+
+    <string name="perm_session_body">BlueCom needs nearby-device access to find other phones, the microphone to talk, and notifications to show an active session. Nothing is sent to the internet and audio is never recorded.</string>
+    <string name="perm_mic_body">To speak, BlueCom needs the microphone. Audio is only sent while you hold the talk button and is never stored.</string>
+    <string name="perm_camera_body">The camera is used only to read the session QR code on this phone.</string>
+
+    <string name="qr_scan_title">Scan QR code</string>
+    <string name="qr_scan_hint">Point the camera at the QR code on the host’s phone.</string>
+    <string name="qr_scan_invalid">This is not a BlueCom QR code.</string>
+
+    <string name="settings_audio_quality">Audio quality</string>
+    <string name="settings_audio_quality_hint">Used for sessions you create. The host lowers it automatically when listeners report packet loss.</string>
+    <string name="settings_transport">Radio</string>
+    <string name="settings_transport_hint">Everyone in a session must use the same radio. QR codes carry the host’s choice.</string>
+    <string name="settings_noise">Background noise reduction</string>
+    <string name="settings_noise_hint">Removes wind, traffic, crowd and machine noise from your voice before it is sent. Strong uses an on-device neural network (RNNoise) and works the same on every phone; System uses the phone’s own filter, which some phones lack.</string>
+    <string name="noise_off">Off</string>
+    <string name="noise_system">System</string>
+    <string name="noise_strong">Strong</string>
+    <string name="settings_relay">Relay for others</string>
+    <string name="settings_relay_hint" formatted="false">Lets phones farther away join through you. Turned off automatically below 30% battery.</string>
+</resources>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_tagline">Şebekesiz sesli iletişim</string>
+
+    <!-- Home -->
+    <string name="home_walkie_title">Telsiz</string>
+    <string name="home_walkie_body">Yakındaki kişilerle bas-konuş. SIM, Wi-Fi veya internet gerekmez.</string>
+    <string name="home_tour_title">Tur Rehberi</string>
+    <string name="home_tour_body">Bir konuşmacı, çok dinleyici. QR kod veya yakın cihaz keşfiyle katılın.</string>
+    <string name="home_nearby_title">Yakındaki cihazlar</string>
+    <string name="home_nearby_body">Diğer telefonları bulun, bağlanın ve bağlantıyı test edin</string>
+    <string name="home_settings_title">Ayarlar ve cihaz bilgisi</string>
+    <string name="home_settings_body">Adınız, bu telefondaki radyolar, uygulama bilgisi</string>
+    <plurals name="home_connected_count">
+        <item quantity="one">%1$d cihaz bağlı</item>
+        <item quantity="other">%1$d cihaz bağlı</item>
+    </plurals>
+
+    <!-- Nearby -->
+    <string name="nearby_title">Yakındaki cihazlar</string>
+    <string name="nearby_transport_label">Aktarım: Nearby Connections</string>
+    <string name="nearby_transport_unsupported">Bu cihazda desteklenmiyor: %1$s</string>
+    <string name="nearby_advertise">Görünür ol</string>
+    <string name="nearby_discover">Ara</string>
+    <string name="nearby_stop_all">Tümünü durdur</string>
+    <string name="nearby_status_idle">Boşta</string>
+    <string name="nearby_status_searching">Aranıyor</string>
+    <string name="nearby_status_visible">Diğerlerine görünür</string>
+    <string name="nearby_status_connecting">Bağlanıyor</string>
+    <string name="nearby_status_connected">Bağlı</string>
+    <string name="nearby_status_disconnected">Bağlantı kesildi</string>
+    <string name="nearby_discovered_header">Yakında bulunanlar</string>
+    <string name="nearby_discovered_empty">Henüz cihaz bulunamadı. Diğer telefon “Görünür ol”a dokunmalı.</string>
+    <string name="nearby_connect">Bağlan</string>
+    <string name="nearby_pending_header">Bağlantıyı onaylayın</string>
+    <string name="nearby_pending_incoming">%1$s bağlanmak istiyor</string>
+    <string name="nearby_pending_outgoing">%1$s cihazına bağlanılıyor</string>
+    <string name="nearby_pending_code">Kod: %1$s</string>
+    <string name="nearby_pending_hint">Yalnızca iki telefonda da aynı kod görünüyorsa kabul edin.</string>
+    <string name="nearby_accept">Kabul et</string>
+    <string name="nearby_reject">Reddet</string>
+    <string name="nearby_connected_header">Bağlı</string>
+    <string name="nearby_connected_empty">Etkin bağlantı yok.</string>
+    <string name="nearby_ping">Ping</string>
+    <string name="nearby_disconnect">Bağlantıyı kes</string>
+    <string name="nearby_rtt">Gidiş-dönüş: %1$d ms</string>
+    <string name="nearby_rtt_unknown">Gidiş-dönüş: henüz ölçülmedi</string>
+    <string name="nearby_ping_stats">Gönderilen ping: %1$d, yanıtlanan: %2$d</string>
+    <string name="nearby_node_id">Düğüm %1$s</string>
+    <string name="nearby_log_header">Olay günlüğü</string>
+
+    <!-- Permissions and radios -->
+    <string name="perm_title">İzin gerekli</string>
+    <string name="perm_body">BlueCom’un diğer telefonları bulup doğrudan bağlanabilmesi için yakındaki cihazlara erişmesi gerekir. İnternete hiçbir şey gönderilmez.</string>
+    <string name="perm_body_location">Bu Android sürümünde sistem, Bluetooth ve Wi-Fi taramasını konum erişimi sayar. BlueCom konumunuzu saklamaz veya paylaşmaz.</string>
+    <string name="perm_grant">İzin ver</string>
+    <string name="perm_open_settings">Uygulama ayarlarını aç</string>
+    <string name="radio_bluetooth_off">Bluetooth kapalı. Yakın cihaz keşfi Bluetooth açıkken daha iyi çalışır.</string>
+    <string name="radio_location_off">Konum hizmetleri kapalı. Android %1$d yakın cihaz taraması için buna ihtiyaç duyar.</string>
+    <string name="radio_open_settings">Ayarları aç</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar ve cihaz bilgisi</string>
+    <string name="settings_name_label">Adınız (yakındaki cihazlara görünür)</string>
+    <string name="settings_save">Kaydet</string>
+    <string name="settings_saved">Kaydedildi</string>
+    <string name="settings_capabilities_header">Bu telefon</string>
+    <string name="settings_capabilities_note">Bu cihazdaki Android API’lerinden algılanmıştır. Burada desteklendiği görünen bir özelliğin güvenilir çalışacağı garanti edilmez.</string>
+    <string name="cap_android">Android sürümü</string>
+    <string name="cap_device">Cihaz</string>
+    <string name="cap_play_services">Google Play hizmetleri (Nearby Connections için gerekli)</string>
+    <string name="cap_bluetooth">Klasik Bluetooth</string>
+    <string name="cap_bluetooth_enabled">Bluetooth açık</string>
+    <string name="cap_ble">Bluetooth Low Energy</string>
+    <string name="cap_ble_multi_adv">BLE çoklu yayın</string>
+    <string name="cap_le_audio">LE Audio</string>
+    <string name="cap_le_audio_broadcast_source">LE Audio yayın kaynağı (Auracast)</string>
+    <string name="cap_le_audio_broadcast_assistant">LE Audio yayın yardımcısı</string>
+    <string name="cap_wifi_direct">Wi-Fi Direct</string>
+    <string name="cap_wifi_aware">Wi-Fi Aware</string>
+    <string name="cap_wifi_aware_available">Wi-Fi Aware şu an kullanılabilir</string>
+    <string name="cap_location_enabled">Konum hizmetleri açık</string>
+    <string name="cap_yes">Evet</string>
+    <string name="cap_no">Hayır</string>
+    <string name="cap_unknown">Bilinmiyor</string>
+    <string name="cap_not_applicable">Uygulanamaz</string>
+    <string name="settings_about_header">Hakkında</string>
+    <string name="settings_about_body">BlueCom yakındaki telefonlarla doğrudan konuşur. Sunucu kullanmaz, hesap gerektirmez ve ses kaydetmez.</string>
+    <string name="settings_version">Sürüm %1$s</string>
+
+    <string name="back">Geri</string>
+</resources>

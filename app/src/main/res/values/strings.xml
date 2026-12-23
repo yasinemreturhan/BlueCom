@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BlueCom</string>
+    <string name="app_tagline">Voice without a network</string>
+
+    <!-- Home -->
+    <string name="home_walkie_title">Walkie-Talkie</string>
+    <string name="home_walkie_body">Push-to-talk with nearby people. No SIM, Wi-Fi or internet needed.</string>
+    <string name="home_tour_title">Tour Guide</string>
+    <string name="home_tour_body">One speaker, many listeners. Join with a QR code or nearby discovery.</string>
+    <string name="home_nearby_title">Nearby devices</string>
+    <string name="home_nearby_body">Discover, connect and test links to other phones</string>
+    <string name="home_settings_title">Settings and device info</string>
+    <string name="home_settings_body">Your name, radios on this phone, app information</string>
+    <plurals name="home_connected_count">
+        <item quantity="one">%1$d device connected</item>
+        <item quantity="other">%1$d devices connected</item>
+    </plurals>
+
+    <!-- Nearby -->
+    <string name="nearby_title">Nearby devices</string>
+    <string name="nearby_transport_label">Transport: Nearby Connections</string>
+    <string name="nearby_transport_unsupported">Unsupported on this device: %1$s</string>
+    <string name="nearby_advertise">Be visible</string>
+    <string name="nearby_discover">Search</string>
+    <string name="nearby_stop_all">Stop all</string>
+    <string name="nearby_status_idle">Idle</string>
+    <string name="nearby_status_searching">Searching</string>
+    <string name="nearby_status_visible">Visible to others</string>
+    <string name="nearby_status_connecting">Connecting</string>
+    <string name="nearby_status_connected">Connected</string>
+    <string name="nearby_status_disconnected">Disconnected</string>
+    <string name="nearby_discovered_header">Found nearby</string>
+    <string name="nearby_discovered_empty">No devices found yet. The other phone must tap “Be visible”.</string>
+    <string name="nearby_connect">Connect</string>
+    <string name="nearby_pending_header">Confirm connection</string>
+    <string name="nearby_pending_incoming">%1$s wants to connect</string>
+    <string name="nearby_pending_outgoing">Connecting to %1$s</string>
+    <string name="nearby_pending_code">Code: %1$s</string>
+    <string name="nearby_pending_hint">Accept only if both phones show the same code.</string>
+    <string name="nearby_accept">Accept</string>
+    <string name="nearby_reject">Reject</string>
+    <string name="nearby_connected_header">Connected</string>
+    <string name="nearby_connected_empty">No active links.</string>
+    <string name="nearby_ping">Ping</string>
+    <string name="nearby_disconnect">Disconnect</string>
+    <string name="nearby_rtt">Round trip: %1$d ms</string>
+    <string name="nearby_rtt_unknown">Round trip: not measured yet</string>
+    <string name="nearby_ping_stats">Pings sent: %1$d, answered: %2$d</string>
+    <string name="nearby_node_id">Node %1$s</string>
+    <string name="nearby_log_header">Event log</string>
+
+    <!-- Permissions and radios -->
+    <string name="perm_title">Permissions needed</string>
+    <string name="perm_body">BlueCom needs access to nearby devices to find and connect to other phones directly. Nothing is sent to the internet.</string>
+    <string name="perm_body_location">On this Android version, the system classifies Bluetooth and Wi-Fi scanning as location access. BlueCom does not store or share your location.</string>
+    <string name="perm_grant">Grant</string>
+    <string name="perm_open_settings">Open app settings</string>
+    <string name="radio_bluetooth_off">Bluetooth is off. Nearby discovery works best with it on.</string>
+    <string name="radio_location_off">Location services are off. Android %1$d needs them for nearby scanning.</string>
+    <string name="radio_open_settings">Open settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings and device info</string>
+    <string name="settings_name_label">Your name (visible to nearby devices)</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_saved">Saved</string>
+    <string name="settings_capabilities_header">This phone</string>
+    <string name="settings_capabilities_note">Detected from Android APIs on this device. Support reported here is not a guarantee that a feature works reliably.</string>
+    <string name="cap_android">Android version</string>
+    <string name="cap_device">Device</string>
+    <string name="cap_play_services">Google Play services (needed for Nearby Connections)</string>
+    <string name="cap_bluetooth">Bluetooth Classic</string>
+    <string name="cap_bluetooth_enabled">Bluetooth turned on</string>
+    <string name="cap_ble">Bluetooth Low Energy</string>
+    <string name="cap_ble_multi_adv">BLE multiple advertisement</string>
+    <string name="cap_le_audio">LE Audio</string>
+    <string name="cap_le_audio_broadcast_source">LE Audio broadcast source (Auracast)</string>
+    <string name="cap_le_audio_broadcast_assistant">LE Audio broadcast assistant</string>
+    <string name="cap_wifi_direct">Wi-Fi Direct</string>
+    <string name="cap_wifi_aware">Wi-Fi Aware</string>
+    <string name="cap_wifi_aware_available">Wi-Fi Aware currently available</string>
+    <string name="cap_location_enabled">Location services on</string>
+    <string name="cap_yes">Yes</string>
+    <string name="cap_no">No</string>
+    <string name="cap_unknown">Unknown</string>
+    <string name="cap_not_applicable">Not applicable</string>
+    <string name="settings_about_header">About</string>
+    <string name="settings_about_body">BlueCom talks to nearby phones directly. It uses no servers, needs no account, and does not record audio.</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="back">Back</string>
+</resources>
